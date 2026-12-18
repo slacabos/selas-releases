@@ -1,0 +1,26 @@
+Selas resynthesis profiles
+
+Grand — Salamander Grand Piano by Alexander Holm, licensed under Creative Commons Attribution 3.0.
+https://github.com/sfzinstruments/SalamanderGrandPiano
+https://creativecommons.org/licenses/by/3.0/
+
+Cellos and Horn — VSCO 2 Community Edition by Versilian Studios, CC0.
+https://github.com/sgossner/VSCO-2-CE
+
+Selected recordings were trimmed, mixed to mono, resampled, level matched and converted to harmonic, dynamic and residual energy measurements.
+
+Additional instrument profiles and percussion
+
+Versilian Studios, VSCO 2 Community Edition and Versilian Community Sample Library (CC0).
+https://github.com/sgossner/VSCO-2-CE
+https://github.com/sgossner/VCSL
+
+FreePats (CC0) — Spanish Classical Guitar, Ukulele, FSBS Clean and Jazz
+electric guitar, and Andrea Biasior's Finger Bass YR and Picked Bass YR.
+https://freepats.zenvoid.org/Guitar/acoustic-guitar.html
+https://freepats.zenvoid.org/GuitarFamily/ukulele.html
+https://freepats.zenvoid.org/ElectricGuitar/clean-electric-guitar.html
+https://freepats.zenvoid.org/ElectricGuitar/clean-electric-bass.html
+
+Drum hits were trimmed, faded, mixed to mono and level matched.
+Ah, Oo and Eh are original synthetic vowel models.
